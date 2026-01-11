@@ -1,3 +1,6 @@
+## Research article
+https://docs.google.com/document/d/1PSCz6CYBLz2EZ9OR3QEC0CK39xZ9x1ETqSzp0oxTrX0/edit?usp=sharing
+
 ## Installation
 
 1.  **Create a virtual environment**:
